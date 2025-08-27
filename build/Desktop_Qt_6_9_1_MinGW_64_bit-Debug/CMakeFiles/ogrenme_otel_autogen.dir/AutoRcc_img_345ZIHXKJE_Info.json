@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/ogrenme_otel_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/onur/Documents/ogrenme_otel",
+	"CMAKE_SOURCE_DIR" : "C:/Users/onur/Documents/ogrenme_otel",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/ogrenme_otel_autogen/include",
+	"INPUTS" : [ "C:/Users/onur/Documents/ogrenme_otel/resimler/hotellogo.png" ],
+	"LOCK_FILE" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/ogrenme_otel_autogen.dir/AutoRcc_img_345ZIHXKJE_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "img" ],
+	"OUTPUT_CHECKSUM" : "345ZIHXKJE",
+	"OUTPUT_NAME" : "qrc_img.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.9.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/onur/Documents/ogrenme_otel/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/ogrenme_otel_autogen.dir/AutoRcc_img_345ZIHXKJE_Used.txt",
+	"SOURCE" : "C:/Users/onur/Documents/ogrenme_otel/resimler/img.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
